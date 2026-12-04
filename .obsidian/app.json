@@ -1,0 +1,8 @@
+{
+  "readableLineLength": false,
+  "promptDelete": false,
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "Pentesting/images",
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative"
+}

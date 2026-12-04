@@ -1,0 +1,10 @@
+{
+  "cssTheme": "Obsidianite",
+  "accentColor": "#4c00ff",
+  "baseFontSize": 15,
+  "interfaceFontFamily": "Consolas",
+  "textFontFamily": "Consolas",
+  "monospaceFontFamily": "Consolas",
+  "theme": "obsidian",
+  "showRibbon": true
+}

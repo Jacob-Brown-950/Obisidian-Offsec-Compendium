@@ -1,0 +1,602 @@
+/*
+ * Beyond TOC
+ *
+ * ANCHORING
+ *
+ * Obsidian centres the note's content column with `max-width: var(--file-line-width)`
+ * and `margin-inline: auto` on `.cm-sizer` / `.markdown-preview-sizer`.
+ *
+ * Rather than compute where that column ends up, the layer below *lays out the
+ * same way*: a three-track grid whose middle track is the column and whose outer
+ * tracks are therefore exactly the gutters Obsidian left over. The card lives in
+ * a gutter track.
+ *
+ * This matters because --file-line-width is a MAX-width, not a width. Any formula
+ * of the form `50% - (--file-line-width / 2)` is wrong as soon as the pane is
+ * narrower than the line width, and points off-screen. The grid is correct at
+ * every width by construction, and the scrollers' symmetric --file-margins
+ * padding cancels out of the arithmetic entirely.
+ *
+ * Nothing here runs per frame: the browser recomputes the tracks on resize, and
+ * the card is a sibling of the scroller rather than a child, so it stays put
+ * while the note scrolls without sticky positioning or a scroll handler.
+ */
+
+/*
+ * The layer needs a containing block. `.view-content` is not positioned by core
+ * Obsidian, so we position it — keyed on the host class `TocLayer` owns for
+ * exactly as long as the layer is mounted. `position: relative` with no offsets
+ * moves nothing and reflows nothing.
+ */
+.workspace-leaf-content[data-type='markdown'] .view-content.beyond-toc-host {
+	position: relative;
+}
+
+.beyond-toc-layer {
+	--beyond-toc-gap: 24px;
+	--beyond-toc-top: 48px;
+	--beyond-toc-bottom: 48px;
+	--beyond-toc-min-width: 160px;
+	--beyond-toc-max-width: 280px;
+	--beyond-toc-font-size: 13px;
+	--beyond-toc-row-height: 28px;
+	--beyond-toc-indent: 14px;
+
+	/* Readable line length off: the column fills the pane, leaving no gutters. */
+	--beyond-toc-column: 100%;
+
+	position: absolute;
+	inset: 0;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) var(--beyond-toc-column) minmax(0, 1fr);
+
+	/*
+	 * Both scrollers reserve a stable scrollbar gutter, so their padding box is
+	 * narrower than their border box on the end side. Reserving the same gutter
+	 * here keeps our centre line on theirs, and collapses to zero on
+	 * overlay-scrollbar platforms exactly when theirs does.
+	 */
+	overflow: hidden;
+	scrollbar-gutter: stable;
+
+	/* So em/ch units inside --file-line-width resolve as they do for the sizer. */
+	font-family: var(--font-text);
+	font-size: var(--font-text-size);
+
+	pointer-events: none;
+}
+
+/*
+ * Readable line length on. `TocLayer` mirrors the active view's state onto the
+ * layer until measured geometry takes over.
+ */
+.beyond-toc-layer.uses-readable-line-width {
+	--beyond-toc-column: min(var(--file-line-width), 100%);
+}
+
+/*
+ * Measured mode.
+ *
+ * Themes are not obliged to use `--file-line-width` — Minimal sizes its column
+ * from its own variables and never sets it — so the track above can be wrong by
+ * a hundred pixels and drop the card on top of the text. When that is detected
+ * (see anchor.ts) the track stops being derived and is pinned to the column's
+ * measured position and width instead.
+ */
+.beyond-toc-layer.is-measured {
+	grid-template-columns:
+		var(--beyond-toc-col-start, 0px)
+		var(--beyond-toc-col-width, 100%)
+		minmax(0, 1fr);
+	/*
+	 * The reserved scrollbar gutter exists only to keep the derived track's centre
+	 * line on the scroller's. Measured values are absolute, so the reservation can
+	 * only add error here.
+	 */
+	scrollbar-gutter: auto;
+}
+
+.beyond-toc-slot {
+	container: beyond-toc-slot / inline-size;
+	position: relative;
+	grid-column: 1;
+	min-width: 0;
+	pointer-events: none;
+}
+
+.beyond-toc-layer.is-right .beyond-toc-slot {
+	grid-column: 3;
+}
+
+.beyond-toc {
+	/* Strength of the active row's accent wash. The accent bar is full strength;
+	   this stays well under it so the bar remains the strongest mark. */
+	--beyond-toc-active-strength: 18%;
+	--beyond-toc-active-wash: color-mix(
+		in srgb,
+		var(--beyond-toc-accent, var(--interactive-accent)) var(--beyond-toc-active-strength),
+		transparent
+	);
+
+	position: absolute;
+	top: var(--beyond-toc-top);
+	inset-inline-end: var(--beyond-toc-gap);
+
+	/* Shrink with the gutter; never encroach on the text. 100cqw is the gutter. */
+	width: clamp(
+		var(--beyond-toc-min-width),
+		calc(100cqw - var(--beyond-toc-gap)),
+		var(--beyond-toc-max-width)
+	);
+	max-height: calc(100% - var(--beyond-toc-top) - var(--beyond-toc-bottom));
+
+	/*
+	 * The card is a column: a fixed title and a scrolling list. The title is
+	 * structurally outside the scroll container, so rows cannot pass behind it.
+	 * A sticky title inside one scrollport would leave them overlapping, needing
+	 * an opaque background and a z-index to hide something that should never have
+	 * been there in the first place.
+	 */
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+
+	padding: 0;
+	background-color: var(--beyond-toc-bg, var(--background-secondary));
+	border: 1px solid var(--beyond-toc-border, var(--background-modifier-border));
+	border-radius: var(--radius-m, 8px);
+	font-size: var(--beyond-toc-font-size);
+	color: var(--beyond-toc-text, var(--text-muted));
+	pointer-events: auto;
+}
+
+.beyond-toc-layer.is-right .beyond-toc {
+	inset-inline-end: auto;
+	inset-inline-start: var(--beyond-toc-gap);
+}
+
+/* Shape options. Colour stays with the theme; see the README on snippets. */
+.beyond-toc.is-square {
+	border-radius: 0;
+}
+
+.beyond-toc.is-borderless {
+	border-color: transparent;
+}
+
+/*
+ * NARROW PANES
+ *
+ * Below its minimum width the card no longer fits beside the text. Rather than
+ * let `overflow: hidden` shave it away a few pixels at a time — which reads as a
+ * rendering fault rather than a decision — it collapses to a slim handle that
+ * opens the card over the text on click.
+ *
+ * Opening is deliberate, never on hover: an overlay that appears because the
+ * pointer drifted past is the behaviour this plugin exists to avoid.
+ *
+ * The threshold itself is settings-driven and lives in a generated stylesheet
+ * (see narrow-sheet.ts), because `@container` conditions cannot contain `var()`.
+ */
+.beyond-toc-handle {
+	--beyond-toc-handle-size: var(--size-4-6, 24px);
+
+	position: absolute;
+	top: var(--beyond-toc-top);
+	/*
+	 * Hug the text like the card does, but never at the cost of being reachable.
+	 *
+	 * 100% here is the gutter's width. The ideal position puts the handle a gap
+	 * away from the text; when the gutter is too narrow for that the expression
+	 * goes negative, and `max()` pins it to the pane edge instead. Without the
+	 * clamp a zero-width gutter — a phone, or readable line length switched off —
+	 * pushes the handle outside the layer, where it is clipped and unclickable.
+	 */
+	inset-inline-start: max(
+		0px,
+		calc(100% - var(--beyond-toc-handle-size) - var(--beyond-toc-gap))
+	);
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: var(--beyond-toc-handle-size);
+	height: var(--beyond-toc-handle-size);
+	border-radius: var(--radius-s, 4px);
+	color: var(--beyond-toc-text, var(--text-muted));
+	background-color: var(--beyond-toc-bg, var(--background-secondary));
+	border: 1px solid var(--beyond-toc-border, var(--background-modifier-border));
+	cursor: var(--cursor, pointer);
+	pointer-events: auto;
+	opacity: 0.75;
+}
+
+.beyond-toc-layer.is-right .beyond-toc-handle {
+	inset-inline-start: auto;
+	inset-inline-end: max(
+		0px,
+		calc(100% - var(--beyond-toc-handle-size) - var(--beyond-toc-gap))
+	);
+}
+
+.beyond-toc-handle:hover {
+	opacity: 1;
+	color: var(--beyond-toc-text-active, var(--text-normal));
+}
+
+/*
+ * While open, the card floats over the text.
+ *
+ * The layer clips its children so its reserved scrollbar gutter keeps our centre
+ * line on the scroller's. Releasing `overflow` to let the card escape would drop
+ * that gutter and shift the whole grid sideways. Widening the slot across all
+ * three tracks gives the card the room instead — no overflow, no clipping, and
+ * the layer's geometry is untouched.
+ */
+.beyond-toc-layer.is-overlay-open .beyond-toc-slot {
+	grid-column: 1 / -1;
+}
+
+.beyond-toc-layer.is-overlay-open .beyond-toc {
+	/* Never wider than the pane it floats over: on a phone the configured
+	   maximum can exceed the whole screen. */
+	width: min(var(--beyond-toc-max-width), 100% - 2 * var(--beyond-toc-gap));
+	max-width: none;
+	inset-inline-start: 0;
+	inset-inline-end: auto;
+	/* Opaque, so the text behind stays readable rather than showing through. */
+	background-color: var(--background-primary);
+	box-shadow: var(--shadow-s, 0 2px 8px rgba(0, 0, 0, 0.25));
+}
+
+/* The overlay slides out from the edge it is anchored to. */
+.beyond-toc {
+	transition:
+		opacity 140ms ease,
+		transform 140ms ease,
+		display 140ms allow-discrete;
+}
+
+@starting-style {
+	.beyond-toc-layer.is-overlay-open .beyond-toc {
+		opacity: 0;
+		transform: translateX(-8px);
+	}
+}
+
+@starting-style {
+	.beyond-toc-layer.is-overlay-open.is-right .beyond-toc {
+		transform: translateX(8px);
+	}
+}
+
+.beyond-toc-layer.is-overlay-open.is-right .beyond-toc {
+	inset-inline-start: auto;
+	inset-inline-end: 0;
+}
+
+/*
+ * SCROLLBAR
+ *
+ * A classic scrollbar is carved out of the content box, so revealing one on
+ * hover reflows every row and drags the chevrons sideways. Both options below
+ * avoid that by keeping the width constant: either always nothing, or always
+ * reserved.
+ *
+ * Default: no scrollbar at all. The list still scrolls by wheel, by drag, and
+ * by the auto-scroll that follows the active heading.
+ */
+.beyond-toc:not(.has-scrollbar) .beyond-toc-list::-webkit-scrollbar {
+	width: 0;
+	height: 0;
+}
+
+/*
+ * Opt-in scrollbar. `scrollbar-gutter: stable` reserves the space even when the
+ * list does not overflow, so the rows sit at the same width on every note and
+ * nothing shifts when a short note becomes a long one.
+ */
+.beyond-toc.has-scrollbar .beyond-toc-list {
+	scrollbar-gutter: stable;
+}
+
+.beyond-toc.has-scrollbar .beyond-toc-list::-webkit-scrollbar {
+	width: var(--size-2-2, 4px);
+}
+
+.beyond-toc.has-scrollbar .beyond-toc-list::-webkit-scrollbar-track {
+	background-color: transparent;
+}
+
+/*
+ * Obsidian's global thumb rule adds a 2px transparent border with
+ * `background-clip: padding-box`, which on a 4px-wide bar leaves nothing
+ * painted at all. Both have to be undone, not just the colour. Its 45px
+ * minimum height is also far too tall for a card this size.
+ */
+.beyond-toc.has-scrollbar .beyond-toc-list::-webkit-scrollbar-thumb {
+	background-color: var(--beyond-toc-border, var(--background-modifier-border));
+	background-clip: border-box;
+	border: none;
+	border-radius: var(--radius-s, 4px);
+	min-height: var(--size-4-6, 24px);
+}
+
+/*
+ * Fixed header. Tinted so it reads as a header band rather than a first row,
+ * which also keeps it legible against whatever scrolls up underneath.
+ */
+.beyond-toc-title {
+	flex: 0 0 auto;
+	background-color: var(--beyond-toc-row-hover-bg, var(--background-modifier-hover));
+	padding: var(--size-4-2, 8px) var(--size-4-3, 12px);
+	border-bottom: 1px solid var(--beyond-toc-border, var(--background-modifier-border));
+	color: var(--beyond-toc-text-active, var(--text-normal));
+	font-weight: var(--font-bold, 600);
+	line-height: var(--beyond-toc-row-height);
+	cursor: var(--cursor-link, pointer);
+}
+
+@media (hover: hover) {
+	.beyond-toc-title:hover {
+		background-color: var(--beyond-toc-row-active-bg, var(--background-modifier-active-hover));
+	}
+}
+
+/* The list, not the card, is what scrolls. */
+.beyond-toc-list {
+	flex: 1 1 auto;
+	overflow-y: auto;
+	list-style: none;
+	margin: 0;
+	padding: var(--size-4-1, 4px) 0 var(--size-4-2, 8px);
+}
+
+.beyond-toc-item {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: var(--size-2-2, 4px);
+	/* Indent by tree position, not heading level: see buildEntries(). */
+	padding-inline-start: calc(
+		var(--size-4-3, 12px) + var(--beyond-toc-row-indent, 0) * var(--beyond-toc-indent)
+	);
+	padding-inline-end: var(--size-4-2, 8px);
+	min-height: var(--beyond-toc-row-height);
+	cursor: var(--cursor-link, pointer);
+	/*
+	 * Two layers, not one. `background-color` carries the level shade and
+	 * `background-image` carries the state tint on top of it, so an active row
+	 * deep in the tree keeps its shade *and* gains the accent wash. Sharing one
+	 * property would make the state replace the shade — which reads as the
+	 * current row receding, since the shade it replaced was often stronger.
+	 */
+	background-color: var(--beyond-toc-row-bg, transparent);
+	background-image: var(--beyond-toc-row-tint, none);
+}
+
+/*
+ * Optional shading by nesting level.
+ *
+ * The tint is a fraction of `--mono-rgb-100`, which Obsidian defines as black in
+ * light themes and white in dark ones. So the same expression darkens as you go
+ * deeper on a light theme and lightens on a dark one, with no theme detection
+ * and no second set of values to keep in sync — it also follows any theme that
+ * defines the variable properly.
+ *
+ * Capped at four levels so deep trees do not run away to solid black or white.
+ */
+.beyond-toc.has-level-shading .beyond-toc-item {
+	--beyond-toc-row-bg: rgba(
+		var(--mono-rgb-100, 0, 0, 0),
+		calc(min(var(--beyond-toc-row-indent, 0), 4) * var(--beyond-toc-shade-step, 0.02))
+	);
+}
+
+/*
+ * Folding animation.
+ *
+ * Rows are removed from flow with `display: none`, which is normally not
+ * animatable. `transition-behavior: allow-discrete` plus `@starting-style` lets
+ * the discrete display change be deferred to the end of the transition on the
+ * way out, and gives an entering row a state to animate *from* on the way in —
+ * so a branch fades and slides rather than snapping.
+ */
+.beyond-toc-item {
+	transition:
+		opacity 120ms ease,
+		transform 120ms ease,
+		display 120ms allow-discrete;
+}
+
+.beyond-toc-item.is-hidden {
+	display: none;
+	opacity: 0;
+	transform: translateY(-4px);
+}
+
+/*
+ * Indent guides: one line per row at its own nesting level. Consecutive rows at
+ * the same depth line up, so a branch reads as a single continuous rule without
+ * needing an element per level. Top-level rows have nothing to guide.
+ */
+.beyond-toc.has-indent-guides .beyond-toc-item:not([data-depth='0'])::after {
+	content: '';
+	position: absolute;
+	inset-block: 0;
+	inset-inline-start: calc(
+		var(--size-4-3, 12px) + (var(--beyond-toc-row-indent, 0) - 0.5) * var(--beyond-toc-indent)
+	);
+	width: 1px;
+	background-color: var(--beyond-toc-border, var(--background-modifier-border));
+	opacity: 0.6;
+}
+
+@starting-style {
+	.beyond-toc-item:not(.is-hidden) {
+		opacity: 0;
+		transform: translateY(-4px);
+	}
+}
+
+/*
+ * The chevron sits at the row's trailing edge, vertically centred: pointing
+ * right when shut, down when open. Rows without children keep the space
+ * reserved so labels truncate at a consistent width down the list.
+ */
+.beyond-toc-twist {
+	/* Size and weight come from the chevron setting; see the data-chevron rules. */
+	--beyond-toc-twist-size: var(--size-4-3, 12px);
+	--beyond-toc-twist-stroke: 2.5px;
+	--beyond-toc-twist-opacity: 0.6;
+
+	flex: 0 0 auto;
+	margin-inline-start: auto;
+	/* Stretch to the row so the chevron is centred in it whatever its size. */
+	align-self: stretch;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: var(--beyond-toc-twist-size);
+	color: var(--beyond-toc-text, var(--text-muted));
+	opacity: var(--beyond-toc-twist-opacity);
+	transform: rotate(90deg);
+	transition: transform 100ms ease, opacity 100ms ease;
+}
+
+/*
+ * Three presentations of the same element, so switching between them never
+ * changes the DOM — only two custom properties.
+ */
+.beyond-toc[data-chevron='large'] .beyond-toc-twist {
+	/* Scaled off the row height, so it keeps filling the row when that changes. */
+	--beyond-toc-twist-size: calc(var(--beyond-toc-row-height) * 0.72);
+	--beyond-toc-twist-stroke: 3.25px;
+	--beyond-toc-twist-opacity: 0.85;
+}
+
+.beyond-toc[data-chevron='hidden'] .beyond-toc-twist {
+	display: none;
+}
+
+.beyond-toc-item.is-collapsed .beyond-toc-twist {
+	transform: rotate(0deg);
+}
+
+.beyond-toc-item:not(.has-children) .beyond-toc-twist {
+	visibility: hidden;
+}
+
+.beyond-toc-twist .svg-icon {
+	width: var(--beyond-toc-twist-size);
+	height: var(--beyond-toc-twist-size);
+	stroke-width: var(--beyond-toc-twist-stroke);
+}
+
+@media (hover: hover) {
+	.beyond-toc-item.has-children .beyond-toc-twist:hover {
+		opacity: 1;
+		color: var(--beyond-toc-text-active, var(--text-normal));
+	}
+}
+
+.beyond-toc-label {
+	/* min-width: 0 lets a long label shrink and ellipsise instead of shoving the
+	   chevron off the row — flex items refuse to shrink below content otherwise. */
+	min-width: 0;
+	color: inherit;
+	text-decoration: none;
+	line-height: var(--line-height-tight, 1.3);
+}
+
+.beyond-toc-label:hover {
+	text-decoration: none;
+}
+
+/* Pointing at a row is not the same as being at it: a light wash, nothing more. */
+@media (hover: hover) {
+	.beyond-toc-item:hover {
+		--beyond-toc-row-tint: linear-gradient(
+			var(--beyond-toc-row-hover-bg, var(--background-modifier-hover)),
+			var(--beyond-toc-row-hover-bg, var(--background-modifier-hover))
+		);
+		color: var(--beyond-toc-text-active, var(--text-normal));
+	}
+}
+
+/*
+ * Where you are, versus what you are pointing at. These must never be
+ * confusable, so they use different signals rather than two strengths of one:
+ * the reading position carries an accent bar, hovering never does.
+ *
+ * The bar is a pseudo-element and the bold weight is pre-reserved by a
+ * transparent shadow of the text, so neither state change reflows the row.
+ */
+.beyond-toc-item.is-on-path,
+.beyond-toc-item.is-active {
+	color: var(--beyond-toc-text-active, var(--text-normal));
+	font-weight: var(--font-semibold, 600);
+}
+
+.beyond-toc-item.is-on-path::before,
+.beyond-toc-item.is-active::before {
+	content: '';
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0;
+	bottom: 0;
+	width: 2px;
+	background-color: var(--beyond-toc-accent, var(--interactive-accent));
+}
+
+/*
+ * The reading position: a muted wash of the accent, laid over whatever shade the
+ * row already has. Deliberately weaker than the accent bar beside it — the bar
+ * stays the strongest mark on the card, and this only has to lift the row clear
+ * of its neighbours.
+ */
+.beyond-toc-item.is-active {
+	--beyond-toc-row-tint: linear-gradient(
+		var(--beyond-toc-row-active-bg, var(--beyond-toc-active-wash)),
+		var(--beyond-toc-row-active-bg, var(--beyond-toc-active-wash))
+	);
+}
+
+/*
+ * Reserve the bold metrics up front: an invisible bold copy of the label sets
+ * the row's intrinsic width, so going active changes weight without changing
+ * layout. Without this, every highlight would reflow the list.
+ */
+.beyond-toc-label::after {
+	content: attr(data-text);
+	display: block;
+	height: 0;
+	overflow: hidden;
+	visibility: hidden;
+	font-weight: var(--font-semibold, 600);
+	pointer-events: none;
+}
+
+.beyond-toc.is-truncated .beyond-toc-title,
+.beyond-toc.is-truncated .beyond-toc-label {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+/*
+ * Motion is decoration here; the plugin must be fully usable without it. Rows
+ * and the overlay appear and disappear instantly, and the reset covers the
+ * discrete `display` transitions too, so nothing lingers mid-fade.
+ */
+@media (prefers-reduced-motion: reduce) {
+	.beyond-toc,
+	.beyond-toc *,
+	.beyond-toc-handle {
+		transition: none;
+	}
+
+	.beyond-toc-item.is-hidden {
+		opacity: 0;
+		transform: none;
+	}
+}

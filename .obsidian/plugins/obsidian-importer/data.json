@@ -1,0 +1,14 @@
+{
+  "importers": {
+    "onenote": {
+      "previouslyImportedIDs": []
+    }
+  },
+  "secrets": {
+    "notion-api": "notion"
+  },
+  "outputLocations": {
+    "notion-api": "Pentesting",
+    "notion": "Pentesting"
+  }
+}

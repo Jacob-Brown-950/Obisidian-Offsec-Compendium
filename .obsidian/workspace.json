@@ -1,0 +1,258 @@
+{
+  "main": {
+    "id": "b949a1b3df9a5084",
+    "type": "split",
+    "children": [
+      {
+        "id": "7a83c4040f955f14",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "43045db909f80a47",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Pentesting/images/image 11.png"
+              },
+              "icon": "lucide-image",
+              "title": "image 11"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1410d737b95c7d3d",
+    "type": "split",
+    "children": [
+      {
+        "id": "07dc9f99533aaa6f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a24b6184dabde6bc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "16c3f9ebe81df151",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c162e6a00fe57491",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "8dda0c162f1255fa",
+            "type": "leaf",
+            "state": {
+              "type": "notebook-navigator",
+              "state": {},
+              "icon": "notebook-navigator",
+              "title": "Notebook Navigator"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 466.30501556396484
+  },
+  "right": {
+    "id": "f75ca35a14f032c7",
+    "type": "split",
+    "children": [
+      {
+        "id": "d131df51c31ba159",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bf8867c33a06e942",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Pentesting/09 Web Application Attacks/Web - SQL - Union-Based Injection.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "066a842273effd85",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Pentesting/09 Web Application Attacks/Web - SQL - Union-Based Injection.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8e26b2e5ab21b47c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "69828fa4752d47a8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "43135532da422173",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Pentesting/images/image 11.png",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "2c7794ec0a5734f3",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "iconic:Open rulebook": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "terminal:Open terminal": false,
+      "omnisearch:Omnisearch": false,
+      "notebook-navigator:Notebook Navigator": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "8dda0c162f1255fa",
+  "lastOpenFiles": [
+    "Pentesting/images/image 1.png",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Privileged Groups.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Kubernetes.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Enabling Disabled Privileges.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - DLL Injection.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Escape Restricted Shells.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Authentication Process.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Wildcards.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Special Permissions.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Logrotate.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Docker.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Containers.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing $PATH.md",
+    "Pentesting/06 Linux Privilege Escalation/-- LinPE - What to Look For --.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Using Mimilib.dll.md",
+    "Pentesting/images/Pasted image 20260831202826.png",
+    "broken links output.md",
+    "Pentesting/images/Pasted image 20260905152650.png",
+    "Pentesting/images/image 2.png",
+    "Pentesting/images/image.png",
+    "Pentesting/images/image 31.png",
+    "Pentesting/images/Pasted image 20260817071931.png",
+    "Pentesting/images/Pasted image 20260905151531.png",
+    "Pentesting/images",
+    "Pentesting/images/Pasted image 20260908204904.png",
+    "orphaned files output.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Plugin Exploit.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Overview.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Citrix - Overview.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Citrix - Breaking Out.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - AV Enum & Bypass (Defender).md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Attacking LSASS.md",
+    "Pentesting/01 Service Reference (by Port)/Port - HTTP-HTTPS (80,443).md",
+    "Pentesting/00 Enumeration & Recon/Recon - Manual - Finding Hidden Directories & Files.md",
+    "Pentesting/images/Pasted image 20260831203228.png",
+    "Pentesting/images/Pasted image 20260827071817.png"
+  ]
+}

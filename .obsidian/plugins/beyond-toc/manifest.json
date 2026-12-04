@@ -1,0 +1,11 @@
+{
+	"id": "beyond-toc",
+	"name": "Beyond TOC",
+	"version": "1.1.1",
+	"minAppVersion": "1.13.0",
+	"description": "Navigate long notes with a floating table of contents that hugs the text and tracks your position as you read.",
+	"author": "Schemen",
+	"authorUrl": "https://github.com/Schemen",
+	"fundingUrl": "https://buymeacoffee.com/schemen",
+	"isDesktopOnly": false
+}
