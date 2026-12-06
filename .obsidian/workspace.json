@@ -11,12 +11,14 @@
             "id": "43045db909f80a47",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Pentesting/images/image 11.png"
+                "file": "Pentesting/01 Service Reference (by Port)/Port - DNS (53).md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "image 11"
+              "icon": "lucide-file",
+              "title": "Port - DNS (53)"
             }
           }
         ]
@@ -215,8 +217,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8dda0c162f1255fa",
+  "active": "43045db909f80a47",
   "lastOpenFiles": [
+    "Pentesting/00 Enumeration & Recon/Recon - OSINT - Fuzzing VHosts.md",
+    "Pentesting/00 Enumeration & Recon/Recon - OSINT - Subdomain Enumeration.md",
+    "Pentesting/00 Enumeration & Recon/Recon - Starter Enum (Nmap & Rustscan).md",
+    "Pentesting/00 Enumeration & Recon/Recon - Databases & Scanning Hosts.md",
+    "Pentesting/00 Enumeration & Recon/Recon - Enum4linux-ng.md",
+    "Pentesting/00 Enumeration & Recon/Recon - Frequently Used Commands & Sites.md",
+    "Pentesting/01 Service Reference (by Port)/Port - DNS (53).md",
+    "Pentesting/01 Service Reference (by Port)/Port - HTTP-HTTPS (80,443).md",
+    "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
     "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Privileged Groups.md",
     "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Kubernetes.md",
@@ -244,15 +255,6 @@
     "Pentesting/images",
     "Pentesting/images/Pasted image 20260908204904.png",
     "orphaned files output.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Plugin Exploit.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Overview.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - Citrix - Overview.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - Citrix - Breaking Out.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - AV Enum & Bypass (Defender).md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - Attacking LSASS.md",
-    "Pentesting/01 Service Reference (by Port)/Port - HTTP-HTTPS (80,443).md",
-    "Pentesting/00 Enumeration & Recon/Recon - Manual - Finding Hidden Directories & Files.md",
-    "Pentesting/images/Pasted image 20260831203228.png",
-    "Pentesting/images/Pasted image 20260827071817.png"
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Plugin Exploit.md"
   ]
 }
