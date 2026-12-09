@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds.md",
+                "file": "Pentesting/09 Web Application Attacks/Web - LFI - IIS ASPX Websites.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds"
+              "title": "Web - LFI - IIS ASPX Websites"
             }
           }
         ],
@@ -234,12 +234,14 @@
   },
   "active": "d5d3140a5a4c226d",
   "lastOpenFiles": [
+    "Pentesting/09 Web Application Attacks/Web - LFI - IIS ASPX Websites.md",
+    "Pentesting/09 Web Application Attacks/Web - File Upload - Overview.md",
+    "Pentesting/09 Web Application Attacks/Web - LFI - Log Poisoning.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Pass the Hash.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Powershell - User Change Lateral Movement.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Enabling Disabled Privileges.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Running Revshell as Another User.md",
-    "Pentesting/09 Web Application Attacks/Web - LFI - IIS ASPX Websites.md",
     "Pentesting/09 Web Application Attacks/Web - Path Traversal - Basics.md",
     "Pentesting/09 Web Application Attacks/Web - Path Traversal - Fuzzing Parameters.md",
     "Pentesting/09 Web Application Attacks/Web - Path Traversal - Basic Bypasses.md",
@@ -260,8 +262,6 @@
     "Pentesting/00 Enumeration & Recon/Recon - Frequently Used Commands & Sites.md",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Privileged Groups.md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Kubernetes.md",
     "Pentesting/images/Pasted image 20260831202826.png",
     "Pentesting/images/Pasted image 20260905152650.png",
     "Pentesting/images/image 2.png",
