@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/07 Windows Privilege Escalation/WinPE - Enabling Disabled Privileges.md",
+                "file": "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WinPE - Enabling Disabled Privileges"
+              "title": "WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds"
             }
           }
         ],
@@ -234,6 +234,8 @@
   },
   "active": "d5d3140a5a4c226d",
   "lastOpenFiles": [
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Pass the Hash.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Powershell - User Change Lateral Movement.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Enabling Disabled Privileges.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Running Revshell as Another User.md",
@@ -260,8 +262,6 @@
     "Pentesting/images/image 1.png",
     "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Privileged Groups.md",
     "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Kubernetes.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - DLL Injection.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
     "Pentesting/images/Pasted image 20260831202826.png",
     "Pentesting/images/Pasted image 20260905152650.png",
     "Pentesting/images/image 2.png",
