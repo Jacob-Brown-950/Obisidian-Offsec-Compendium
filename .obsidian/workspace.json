@@ -27,16 +27,72 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/09 Web Application Attacks/Web - LFI - IIS ASPX Websites.md",
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NetExec.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Web - LFI - IIS ASPX Websites"
+              "title": "AD - Post-Cred - NetExec"
+            }
+          },
+          {
+            "id": "98896a034ec3fad1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetUserSPNs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AD - Post-Cred - impacket - GetUserSPNs"
+            }
+          },
+          {
+            "id": "cf2970d9ef418e67",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Certipy-AD.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AD - Post-Cred - Certipy-AD"
+            }
+          },
+          {
+            "id": "51ad78cfdd2d1b85",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - smbclient.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AD - Post-Cred - smbclient"
+            }
+          },
+          {
+            "id": "cc623c462334f497",
+            "type": "leaf",
+            "state": {
+              "type": "split-diff-view",
+              "state": {
+                "aFile": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+                "bFile": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: AD - Post-Cred - Bloodhound  (Working Tree)"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -70,7 +126,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "bloodhound",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -105,11 +161,11 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 466.30501556396484
+    "width": 446.14501190185547
   },
   "right": {
     "id": "f75ca35a14f032c7",
@@ -232,8 +288,27 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d5d3140a5a4c226d",
+  "active": "cc623c462334f497",
   "lastOpenFiles": [
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - BloodyAD.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Certipy-AD.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetUserSPNs.md",
+    "Pentesting/09 Web Application Attacks/Web - Path Traversal - Fuzzing Parameters.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NetExec.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - smbclient.md",
+    "Pentesting/01 Service Reference (by Port)/Port - Kerberos (88).md",
+    "Pentesting/00 Enumeration & Recon/Recon - Manual - setspn.md",
+    "Pentesting/13 Authentication Theory & Protocols/Auth - Bearer Tokens.md",
+    "Pentesting/13 Authentication Theory & Protocols/Auth - SSO & Identity Protocols.md",
+    "Pentesting/13 Authentication Theory & Protocols/Auth - LDAP Authentication.md",
+    "Pentesting/13 Authentication Theory & Protocols/Auth - Kerberos Authentication.md",
+    "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
+    "Pentesting/00 Enumeration & Recon/Recon - Starter Enum (Nmap & Rustscan).md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Using Mimilib.dll.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Plugin Exploit.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Overview.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Create a WPAD Record.md",
     "Pentesting/09 Web Application Attacks/Web - LFI - IIS ASPX Websites.md",
     "Pentesting/09 Web Application Attacks/Web - File Upload - Overview.md",
     "Pentesting/09 Web Application Attacks/Web - LFI - Log Poisoning.md",
@@ -241,25 +316,6 @@
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Pass the Hash.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Powershell - User Change Lateral Movement.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Enabling Disabled Privileges.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - Running Revshell as Another User.md",
-    "Pentesting/09 Web Application Attacks/Web - Path Traversal - Basics.md",
-    "Pentesting/09 Web Application Attacks/Web - Path Traversal - Fuzzing Parameters.md",
-    "Pentesting/09 Web Application Attacks/Web - Path Traversal - Basic Bypasses.md",
-    "Pentesting/09 Web Application Attacks/Web - HTML Injection - Overview.md",
-    "Pentesting/09 Web Application Attacks/Web - HTML Injection - Testing Input Fields.md",
-    "Pentesting/09 Web Application Attacks/Web - LFI - Concept.md",
-    "Pentesting/09 Web Application Attacks/Web - LFI - Attack Walkthrough.md",
-    "Pentesting/09 Web Application Attacks/Web - SQL - File Interaction & Permissions.md",
-    "Pentesting/09 Web Application Attacks/Web - SQL - File Writing.md",
-    "Pentesting/09 Web Application Attacks/Web - SQL - Fundamentals.md",
-    "Pentesting/00 Enumeration & Recon/Recon - OSINT - Fuzzing VHosts.md",
-    "Pentesting/00 Enumeration & Recon/Recon - OSINT - Subdomain Enumeration.md",
-    "Pentesting/01 Service Reference (by Port)/Port - HTTP-HTTPS (80,443).md",
-    "Pentesting/00 Enumeration & Recon/Recon - Starter Enum (Nmap & Rustscan).md",
-    "Pentesting/01 Service Reference (by Port)/Port - DNS (53).md",
-    "Pentesting/00 Enumeration & Recon/Recon - Databases & Scanning Hosts.md",
-    "Pentesting/00 Enumeration & Recon/Recon - Enum4linux-ng.md",
-    "Pentesting/00 Enumeration & Recon/Recon - Frequently Used Commands & Sites.md",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
     "Pentesting/images/Pasted image 20260831202826.png",
