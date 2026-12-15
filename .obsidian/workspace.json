@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - secretsdump.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AD - Post-Cred - Restore Deleted Users & Items"
+              "title": "AD - Post-Cred - impacket - secretsdump"
             }
           },
           {
@@ -303,8 +303,8 @@
   },
   "active": "cc623c462334f497",
   "lastOpenFiles": [
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetUserSPNs.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NetExec.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Certipy-AD.md",
