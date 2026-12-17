@@ -8,105 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "43045db909f80a47",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pentesting/09 Web Application Attacks/Web - Path Traversal - Fuzzing Parameters.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Web - Path Traversal - Fuzzing Parameters"
-            }
-          },
-          {
-            "id": "d5d3140a5a4c226d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NetExec.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AD - Post-Cred - NetExec"
-            }
-          },
-          {
-            "id": "98896a034ec3fad1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetUserSPNs.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AD - Post-Cred - impacket - GetUserSPNs"
-            }
-          },
-          {
-            "id": "cf2970d9ef418e67",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Certipy-AD.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AD - Post-Cred - Certipy-AD"
-            }
-          },
-          {
-            "id": "51ad78cfdd2d1b85",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - smbclient.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AD - Post-Cred - smbclient"
-            }
-          },
-          {
             "id": "cc623c462334f497",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - secretsdump.md",
+                "file": "Pentesting/09 Web Application Attacks/Web - File Upload - Steal NTLM Hashes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AD - Post-Cred - impacket - secretsdump"
+              "title": "Web - File Upload - Steal NTLM Hashes"
             }
           },
           {
-            "id": "8aacee2e39984f12",
+            "id": "6ca7dcd218af0ec4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+                "file": "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AD - Post-Cred - Bloodhound"
+              "title": "WinPE - Credential Hunting"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -178,7 +108,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 446.14501190185547
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "f75ca35a14f032c7",
@@ -301,14 +232,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cc623c462334f497",
+  "active": "6ca7dcd218af0ec4",
   "lastOpenFiles": [
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+    "Pentesting/09 Web Application Attacks/Web - File Upload - Steal NTLM Hashes.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - smbclient.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Certipy-AD.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetUserSPNs.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NetExec.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Certipy-AD.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - smbclient.md",
+    "Pentesting/09 Web Application Attacks/Web - File Upload - Overview.md",
+    "Pentesting/09 Web Application Attacks/Web - File Upload - Limited Uploads.md",
+    "Pentesting/00 Enumeration & Recon/Recon - OSINT - Fuzzing VHosts.md",
+    "Pentesting/00 Enumeration & Recon/Recon - OSINT - Subdomain Enumeration.md",
+    "Pentesting/01 Service Reference (by Port)/Port - HTTP-HTTPS (80,443).md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - secretsdump.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Credential Hunting (Network Traffic).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - BloodyAD.md",
@@ -323,13 +261,6 @@
     "Pentesting/00 Enumeration & Recon/Recon - Starter Enum (Nmap & Rustscan).md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Using Mimilib.dll.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Plugin Exploit.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Overview.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Create a WPAD Record.md",
-    "Pentesting/09 Web Application Attacks/Web - LFI - IIS ASPX Websites.md",
-    "Pentesting/09 Web Application Attacks/Web - File Upload - Overview.md",
-    "Pentesting/09 Web Application Attacks/Web - LFI - Log Poisoning.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Pass the Hash.md",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
     "Pentesting/images/Pasted image 20260831202826.png",
