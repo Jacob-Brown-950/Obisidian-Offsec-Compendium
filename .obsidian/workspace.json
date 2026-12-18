@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/09 Web Application Attacks/Web - File Upload - Steal NTLM Hashes.md",
+                "file": "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeTcbPrivilege.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Web - File Upload - Steal NTLM Hashes"
+              "title": "WinPE - PrivGroup - SeTcbPrivilege"
             }
           },
           {
@@ -35,8 +35,7 @@
               "title": "WinPE - Credential Hunting"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -108,8 +107,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "f75ca35a14f032c7",
@@ -232,9 +230,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6ca7dcd218af0ec4",
+  "active": "cc623c462334f497",
   "lastOpenFiles": [
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeImpersonatePrivilege - Windows 10 & Server 2016-2019.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeTcbPrivilege.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeBackupPrivilege - Shadowcopy Stuck Files (NTDS.dit).md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeBackupPrivilege - General Exploit.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - Privileges to Look For.md",
     "Pentesting/09 Web Application Attacks/Web - File Upload - Steal NTLM Hashes.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - smbclient.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Certipy-AD.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetUserSPNs.md",
@@ -254,13 +259,6 @@
     "Pentesting/01 Service Reference (by Port)/Port - Kerberos (88).md",
     "Pentesting/00 Enumeration & Recon/Recon - Manual - setspn.md",
     "Pentesting/13 Authentication Theory & Protocols/Auth - Bearer Tokens.md",
-    "Pentesting/13 Authentication Theory & Protocols/Auth - SSO & Identity Protocols.md",
-    "Pentesting/13 Authentication Theory & Protocols/Auth - LDAP Authentication.md",
-    "Pentesting/13 Authentication Theory & Protocols/Auth - Kerberos Authentication.md",
-    "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
-    "Pentesting/00 Enumeration & Recon/Recon - Starter Enum (Nmap & Rustscan).md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Using Mimilib.dll.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - DNS Admins - Plugin Exploit.md",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
     "Pentesting/images/Pasted image 20260831202826.png",
