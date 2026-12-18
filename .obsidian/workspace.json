@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeTcbPrivilege.md",
+                "file": "Pentesting/09 Web Application Attacks/Web - File Upload - SYMLINKS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WinPE - PrivGroup - SeTcbPrivilege"
+              "title": "Web - File Upload - SYMLINKS"
             }
           },
           {
@@ -107,7 +107,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 774.4650192260742
   },
   "right": {
     "id": "f75ca35a14f032c7",
@@ -232,8 +232,9 @@
   },
   "active": "cc623c462334f497",
   "lastOpenFiles": [
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeImpersonatePrivilege - Windows 10 & Server 2016-2019.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeTcbPrivilege.md",
+    "Pentesting/09 Web Application Attacks/Web - File Upload - SYMLINKS.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeImpersonatePrivilege - Windows 10 & Server 2016-2019.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeBackupPrivilege - Shadowcopy Stuck Files (NTDS.dit).md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeBackupPrivilege - General Exploit.md",
@@ -258,7 +259,6 @@
     "Pentesting/09 Web Application Attacks/Web - Path Traversal - Fuzzing Parameters.md",
     "Pentesting/01 Service Reference (by Port)/Port - Kerberos (88).md",
     "Pentesting/00 Enumeration & Recon/Recon - Manual - setspn.md",
-    "Pentesting/13 Authentication Theory & Protocols/Auth - Bearer Tokens.md",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
     "Pentesting/images/Pasted image 20260831202826.png",
