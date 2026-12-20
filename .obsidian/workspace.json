@@ -107,8 +107,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 774.4650192260742,
-    "collapsed": true
+    "width": 759.1050338745117
   },
   "right": {
     "id": "f75ca35a14f032c7",
@@ -233,6 +232,9 @@
   },
   "active": "cc623c462334f497",
   "lastOpenFiles": [
+    "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+    "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
     "Pentesting/09 Web Application Attacks/Web - File Upload - SYMLINKS.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeTcbPrivilege.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeImpersonatePrivilege - Windows 10 & Server 2016-2019.md",
@@ -253,13 +255,10 @@
     "Pentesting/01 Service Reference (by Port)/Port - HTTP-HTTPS (80,443).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - secretsdump.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Credential Hunting (Network Traffic).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - BloodyAD.md",
     "Pentesting/09 Web Application Attacks/Web - Path Traversal - Fuzzing Parameters.md",
-    "Pentesting/01 Service Reference (by Port)/Port - Kerberos (88).md",
-    "Pentesting/00 Enumeration & Recon/Recon - Manual - setspn.md",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
     "Pentesting/images/Pasted image 20260831202826.png",
