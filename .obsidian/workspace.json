@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
+                "file": "Pentesting/05 Password & Brute-Force Attacks/Creds - Password Managers - Ansible.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Port - SMB (139,445)"
+              "title": "Creds - Password Managers - Ansible"
             }
           },
           {
@@ -232,9 +232,11 @@
   },
   "active": "cc623c462334f497",
   "lastOpenFiles": [
+    "Pentesting/images/Pasted image 20261220171808.png",
+    "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
+    "Pentesting/05 Password & Brute-Force Attacks/Creds - Password Managers - Ansible.md",
     "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
-    "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
     "Pentesting/09 Web Application Attacks/Web - File Upload - SYMLINKS.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeTcbPrivilege.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeImpersonatePrivilege - Windows 10 & Server 2016-2019.md",
@@ -257,8 +259,6 @@
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Credential Hunting (Network Traffic).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - BloodyAD.md",
-    "Pentesting/09 Web Application Attacks/Web - Path Traversal - Fuzzing Parameters.md",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
     "Pentesting/images/Pasted image 20260831202826.png",
