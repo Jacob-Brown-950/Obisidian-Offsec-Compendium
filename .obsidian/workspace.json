@@ -34,8 +34,23 @@
               "icon": "lucide-file",
               "title": "WinPE - Credential Hunting"
             }
+          },
+          {
+            "id": "edbfd915c8b641c5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Impacket - AddComputer.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AD - Post-Cred - Impacket - AddComputer"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -107,7 +122,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 759.1050338745117
+    "width": 765.825065612793
   },
   "right": {
     "id": "f75ca35a14f032c7",
@@ -230,13 +245,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cc623c462334f497",
+  "active": "edbfd915c8b641c5",
   "lastOpenFiles": [
-    "Pentesting/images/Pasted image 20261220171808.png",
-    "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - getTGT.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
     "Pentesting/05 Password & Brute-Force Attacks/Creds - Password Managers - Ansible.md",
-    "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetNPUsers.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Impacket - AddComputer.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+    "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
+    "Pentesting/01 Service Reference (by Port)/Port - SMTP (25,587).md",
+    "Pentesting/images/Pasted image 20261220171808.png",
+    "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
     "Pentesting/09 Web Application Attacks/Web - File Upload - SYMLINKS.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeTcbPrivilege.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeImpersonatePrivilege - Windows 10 & Server 2016-2019.md",
@@ -245,7 +265,6 @@
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeBackupPrivilege - General Exploit.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - Privileges to Look For.md",
     "Pentesting/09 Web Application Attacks/Web - File Upload - Steal NTLM Hashes.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - smbclient.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Certipy-AD.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetUserSPNs.md",
@@ -255,9 +274,6 @@
     "Pentesting/00 Enumeration & Recon/Recon - OSINT - Fuzzing VHosts.md",
     "Pentesting/00 Enumeration & Recon/Recon - OSINT - Subdomain Enumeration.md",
     "Pentesting/01 Service Reference (by Port)/Port - HTTP-HTTPS (80,443).md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - secretsdump.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Credential Hunting (Network Traffic).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
@@ -268,7 +284,6 @@
     "Pentesting/images/image 31.png",
     "Pentesting/images/Pasted image 20260817071931.png",
     "Pentesting/images/Pasted image 20260905151531.png",
-    "Pentesting/images",
-    "Pentesting/images/Pasted image 20260908204904.png"
+    "Pentesting/images"
   ]
 }
