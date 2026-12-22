@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Impacket - AddComputer.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WinPE - Credential Hunting"
+              "title": "AD - Post-Cred - Impacket - AddComputer"
             }
           },
           {
@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -245,13 +245,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "edbfd915c8b641c5",
+  "active": "6ca7dcd218af0ec4",
   "lastOpenFiles": [
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - getTGT.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
-    "Pentesting/05 Password & Brute-Force Attacks/Creds - Password Managers - Ansible.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetNPUsers.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Impacket - AddComputer.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - getTGT.md",
+    "Pentesting/05 Password & Brute-Force Attacks/Creds - Password Managers - Ansible.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
     "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
     "Pentesting/01 Service Reference (by Port)/Port - SMTP (25,587).md",
