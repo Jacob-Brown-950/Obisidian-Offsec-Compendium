@@ -27,12 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Impacket - AddComputer.md",
+                "file": "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing HashiCorp Vault Service.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "AD - Post-Cred - Impacket - AddComputer"
+              "title": "LinPE - Abusing HashiCorp Vault Service"
             }
           },
           {
@@ -247,8 +250,19 @@
   },
   "active": "6ca7dcd218af0ec4",
   "lastOpenFiles": [
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetNPUsers.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Capabilities.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing HashiCorp Vault Service.md",
+    "Pentesting/01 Service Reference (by Port)/Port - MySQL (3306).md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Enumeration & Quick Wins.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Docker.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Cron Jobs.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Containers.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing $PATH.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Sudo Rights.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Special Permissions.md",
+    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Privileged Groups.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Impacket - AddComputer.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetNPUsers.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - getTGT.md",
     "Pentesting/05 Password & Brute-Force Attacks/Creds - Password Managers - Ansible.md",
@@ -263,17 +277,6 @@
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeDebugPrivilege - Dumping Memory Creds.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeBackupPrivilege - Shadowcopy Stuck Files (NTDS.dit).md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeBackupPrivilege - General Exploit.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - Privileges to Look For.md",
-    "Pentesting/09 Web Application Attacks/Web - File Upload - Steal NTLM Hashes.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - smbclient.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Certipy-AD.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetUserSPNs.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NetExec.md",
-    "Pentesting/09 Web Application Attacks/Web - File Upload - Overview.md",
-    "Pentesting/09 Web Application Attacks/Web - File Upload - Limited Uploads.md",
-    "Pentesting/00 Enumeration & Recon/Recon - OSINT - Fuzzing VHosts.md",
-    "Pentesting/00 Enumeration & Recon/Recon - OSINT - Subdomain Enumeration.md",
-    "Pentesting/01 Service Reference (by Port)/Port - HTTP-HTTPS (80,443).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
