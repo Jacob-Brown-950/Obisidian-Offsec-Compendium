@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+                "file": "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "AD - Post-Cred - Bloodhound"
+              "title": "Port - LDAP (389,636, 3268, 3269)"
             }
           }
         ],
@@ -256,9 +256,10 @@
   },
   "active": "edbfd915c8b641c5",
   "lastOpenFiles": [
-    "Pentesting/01 Service Reference (by Port)/Port - Kerberos (88).md",
-    "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+    "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
+    "Pentesting/01 Service Reference (by Port)/Port - Kerberos (88).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Impacket - AddComputer.md",
     "Pentesting/05 Password & Brute-Force Attacks/Creds - Password Managers - Ansible.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - getTGT.md",
@@ -282,7 +283,6 @@
     "Pentesting/images/Pasted image 20261220171808.png",
     "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
     "Pentesting/09 Web Application Attacks/Web - File Upload - SYMLINKS.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - PrivGroup - SeTcbPrivilege.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
