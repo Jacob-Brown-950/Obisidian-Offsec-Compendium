@@ -57,9 +57,26 @@
               "icon": "lucide-file",
               "title": "Port - LDAP (389,636, 3268, 3269)"
             }
+          },
+          {
+            "id": "070d7472b65bf49d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "AD - Post-Cred - Bloodhound"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -254,10 +271,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "edbfd915c8b641c5",
+  "active": "070d7472b65bf49d",
   "lastOpenFiles": [
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
+    "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
     "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
     "Pentesting/01 Service Reference (by Port)/Port - Kerberos (88).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Impacket - AddComputer.md",
@@ -281,7 +299,6 @@
     "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
     "Pentesting/01 Service Reference (by Port)/Port - SMTP (25,587).md",
     "Pentesting/images/Pasted image 20261220171808.png",
-    "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
     "Pentesting/09 Web Application Attacks/Web - File Upload - SYMLINKS.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items",
     "Pentesting/images/image 11.png",
