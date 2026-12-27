@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - DPAPI.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Port - LDAP (389,636, 3268, 3269)"
+              "title": "AD - Post-Cred - DPAPI"
             }
           },
           {
@@ -64,7 +64,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
+                "file": "Pentesting/07 Windows Privilege Escalation/WinPE - Windows Exploit Suggester.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -72,11 +72,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "AD - Post-Cred - Bloodhound"
+              "title": "WinPE - Windows Exploit Suggester"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -271,9 +271,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "070d7472b65bf49d",
+  "active": "edbfd915c8b641c5",
   "lastOpenFiles": [
     "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Windows Exploit Suggester.md",
+    "Pentesting/07 Windows Privilege Escalation/WinPE - Windows Credential Manager.md",
+    "Pentesting/07 Windows Privilege Escalation/-- WinPE - Useful Tools --.md",
+    "Pentesting/07 Windows Privilege Escalation/-- WinPE - Main Goal --.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
     "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
@@ -295,11 +299,7 @@
     "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing $PATH.md",
     "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Sudo Rights.md",
     "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Special Permissions.md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Privileged Groups.md",
-    "Pentesting/07 Windows Privilege Escalation/WinPE - Credential Hunting.md",
-    "Pentesting/01 Service Reference (by Port)/Port - SMTP (25,587).md",
     "Pentesting/images/Pasted image 20261220171808.png",
-    "Pentesting/09 Web Application Attacks/Web - File Upload - SYMLINKS.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items",
     "Pentesting/images/image 11.png",
     "Pentesting/images/image 1.png",
