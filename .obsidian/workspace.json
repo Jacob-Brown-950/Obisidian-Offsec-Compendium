@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - DPAPI.md",
+                "file": "Pentesting/01 Service Reference (by Port)/Port - MSSQL (1433).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,7 +55,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "AD - Post-Cred - DPAPI"
+              "title": "Port - MSSQL (1433)"
             }
           },
           {
@@ -64,7 +64,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting/07 Windows Privilege Escalation/WinPE - Windows Exploit Suggester.md",
+                "file": "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NetExec.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -72,7 +72,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "WinPE - Windows Exploit Suggester"
+              "title": "AD - Post-Cred - NetExec"
             }
           }
         ],
@@ -273,32 +273,32 @@
   },
   "active": "edbfd915c8b641c5",
   "lastOpenFiles": [
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - DPAPI.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NetExec.md",
+    "Pentesting/01 Service Reference (by Port)/Port - MSSQL (1433).md",
+    "Pentesting/01 Service Reference (by Port)/Port - FTP (21).md",
+    "Pentesting/01 Service Reference (by Port)/Port - MySQL (3306).md",
+    "Pentesting/01 Service Reference (by Port)/Port - HTTP-HTTPS (80,443).md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Rubeus (SPNs).md",
     "Pentesting/01 Service Reference (by Port)/Port - LDAP (389,636, 3268, 3269).md",
+    "Pentesting/01 Service Reference (by Port)/Port - Kerberos (88).md",
+    "Pentesting/Checklists/Checklist - AD.md",
+    "Pentesting/02 Active Directory Attacks/AD - Pre-Cred - User Discovery.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - rpcclient.md",
+    "Pentesting/01 Service Reference (by Port)/Port - RDP (3389).md",
+    "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
+    "Pentesting/01 Service Reference (by Port)/Port - DNS (53).md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Pass the Hash.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NTDS.dit.md",
+    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - secretsdump.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Windows Exploit Suggester.md",
     "Pentesting/07 Windows Privilege Escalation/WinPE - Windows Credential Manager.md",
     "Pentesting/07 Windows Privilege Escalation/-- WinPE - Useful Tools --.md",
     "Pentesting/07 Windows Privilege Escalation/-- WinPE - Main Goal --.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Bloodhound.md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items.md",
-    "Pentesting/01 Service Reference (by Port)/Port - SMB (139,445).md",
-    "Pentesting/01 Service Reference (by Port)/Port - Kerberos (88).md",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Impacket - AddComputer.md",
     "Pentesting/05 Password & Brute-Force Attacks/Creds - Password Managers - Ansible.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - getTGT.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetUserSPNs.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - impacket - GetNPUsers.md",
-    "Pentesting/02 Active Directory Attacks/AD - Post-Cred - NetExec.md",
-    "Pentesting/01 Service Reference (by Port)/Port - DNS (53).md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing HashiCorp Vault Service.md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Capabilities.md",
-    "Pentesting/01 Service Reference (by Port)/Port - MySQL (3306).md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Enumeration & Quick Wins.md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Docker.md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Cron Jobs.md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Containers.md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing $PATH.md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Sudo Rights.md",
-    "Pentesting/06 Linux Privilege Escalation/LinPE - Abusing Special Permissions.md",
     "Pentesting/images/Pasted image 20261220171808.png",
     "Pentesting/02 Active Directory Attacks/AD - Post-Cred - Restore Deleted Users & Items",
     "Pentesting/images/image 11.png",
